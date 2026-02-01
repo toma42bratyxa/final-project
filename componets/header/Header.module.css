@@ -1,0 +1,109 @@
+.header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 0 20px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.logo span span {
+  color: #3498db;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #bdc3c7;
+  font-weight: 500;
+  transition: color 0.3s;
+  padding: 5px 0;
+}
+
+.nav a:hover {
+  color: white;
+}
+
+.active {
+  color: white !important;
+  border-bottom: 2px solid #3498db;
+}
+
+.authBlock {
+  display: flex;
+  align-items: center;
+}
+
+.guestLinks {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.guestLinks a {
+  text-decoration: none;
+  color: white;
+}
+
+.regBtn {
+  background-color: #3498db;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.regBtn:hover {
+  background-color: #2980b9;
+}
+
+.logoutBtn {
+  background: none;
+  border: 1px solid #e74c3c;
+  color: #e74c3c;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s;
+}
+
+.logoutBtn:hover {
+  background-color: #e74c3c;
+  color: white;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+  .nav {
+    display: none; /* В идеале тут должно быть бургер-меню */
+  }
+}

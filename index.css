@@ -1,0 +1,45 @@
+/* 1. Обнуление отступов (Reset) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Чтобы padding не раздувал ширину элементов */
+}
+
+/* 2. Общие настройки страницы */
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px; /* Соблюдаем требование: не менее 13px */
+  line-height: 1.5;
+  color: #333;
+  background-color: #f4f7f6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 3. Глобальные настройки ссылок */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.3s;
+}
+
+/* 4. Интерактивность (требование: курсор pointer и изменение вида) */
+button, a {
+  cursor: pointer;
+}
+
+button:hover, a:hover {
+  opacity: 0.8;
+}
+
+/* 5. Заголовки */
+h1, h2, h3 {
+  margin-bottom: 1rem;
+  color: #2c3e50;
+}
+
+/* 6. Вспомогательный класс для контейнеров */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
